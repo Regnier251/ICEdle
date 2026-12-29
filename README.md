@@ -19,7 +19,7 @@
 
 ## 🎥 Video Demo
 
-[![Watch the ICEdle Demo](https://img.youtube.com/vi/tndMDuxVXcA/maxresdefault.jpg)](https://youtu.be/tndMDuxVXcA)
+[![Watch the ICEdle Demo]([https://img.youtube.com/vi/tndMDuxVXcA/maxresdefault.jpg](https://orujoettwknrnwgkrqcy.supabase.co/storage/v1/object/public/Proyectos/ICEdle%20miniatura.png))](https://youtu.be/tndMDuxVXcA)
 
 > Click the image above to watch the full demo on YouTube, or use this link: [https://youtu.be/tndMDuxVXcA](https://youtu.be/tndMDuxVXcA)
 
