@@ -38,11 +38,6 @@
 - **Progress Tracking:** Keeps track of the player's guess history.
 - **Animation System:** Engaging visual feedback for every guess and game state transition.
 
-## 📸 Screenshots
-
-| Gameplay | Mobile View |
-| :---: | :---: |
-| ![Gameplay](URL_DE_TU_CAPTURA_DESKTOP) | ![Mobile](URL_DE_TU_CAPTURA_MOBILE) |
 
 ## 🛠️ Technologies Used
 
